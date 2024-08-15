@@ -1,4 +1,6 @@
-![Logo for Flash Frame](https://github.com/user-attachments/assets/31591139-773e-4f7d-9895-679d7cbadcf1)
+
+![Logo flashframe](https://github.com/user-attachments/assets/11a34282-0fe5-42ba-b5e6-f04bb2f54050)
+
 # Flash Frame Photography
 ## Freeze time with Flash Frame##  !
 
